@@ -61,7 +61,7 @@ To create orthographic view of given 3D model
 
 ## OUTPUT
 
-<img width="612" height="4712" alt="Screenshot 2026-12-07 215035" src="https://github.com/user-attachments/assets/97dd6f72-0df2-44e3-a3be-3fdfddd7063e" />
+<img width="612" height="412" alt="Screenshot 2026-12-07 215035" src="https://github.com/user-attachments/assets/97dd6f72-0df2-44e3-a3be-3fdfddd7063e" />
 
 
 Thus, the given 3D model is converted into orthographic view.
